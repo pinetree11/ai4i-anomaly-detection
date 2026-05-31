@@ -19,6 +19,9 @@ data/raw/*.csv
 data/processed/*.csv
 data/processed/*.parquet
 data/processed/*.pkl
+data/processed/**/*.csv
+data/processed/**/*.npz
+data/processed/**/*.json
 
 # Results
 results/figures/*
@@ -31,4 +34,3 @@ results/metrics/*
 Thumbs.db
 .vscode/
 .idea/
-
